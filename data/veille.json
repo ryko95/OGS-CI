@@ -1,13 +1,31 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-01T03:50:47+00:00",
-  "sources_interrogees": 17,
-  "nouvelles_references": 0,
-  "requêtes_en_echec": 1,
+  "derniere_veille": "2026-12-02T04:27:35+00:00",
+  "sources_interrogees": 18,
+  "nouvelles_references": 2,
+  "requêtes_en_echec": 0,
   "reseaux_requetes_reussies": 14,
   "reseaux_requetes_en_echec": 0,
   "reseaux_requetes_prevues": 14,
   "articles": [
+    {
+      "id": "bf5598fe99e90388c1f0",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzJBQXk3VUt6T0tSWDA5UzF6WHFaWWk5Q0VYLU1jdHdjc091Y2x4SmR0eC1ZT3Zvd0lfYWM2aW9HU1BBd3BWRjFycTBRRjN6UkVvR2c4Q2V3S0gtUnZ5X0J3aHlMYkJnOEVsZmxSbU1XU0tKaGJSOGg3UjV4VlZkenhQZjRHRlFEcFpHQmVhbVFGdXBkZG5HMFJfMERCSmhRX0g4ZnNpRFF2ZFdibEZ3alE4N0FVM0J6LUpaX0IwQmRnQQ?oc=5",
+      "domaine": "news.google.com",
+      "date_publication": "2026-12-01",
+      "premiere_detection": "2026-12-02T04:27:35+00:00",
+      "statut": "Article à vérifier",
+      "categorie_source": "Presse"
+    },
+    {
+      "id": "4e55fd7b7c5d6a2f1647",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOelBuWm1uUlV5cGdEcTNqYmtkVldkbzVSTlNwZEp2T1Z0bEFPSHhsSDdLQVA4RFpnLVpKRHFaMmFkRXhnc0JsVEIxakladENZaUswNXBEdnc5YmRlanlkY0I2Rnh3OVdqT0Q4b2JLaUQ5VEdMS2hvSzAySDVSbS15ZEZpdHFPQnBGV1hvbU95dy15amwzY3R1UzNScmlfd2RaUmxDNV9PdnMxOUJsa1dqZFlDNVRMbC1nMGpQc21EOVk?oc=5",
+      "domaine": "news.google.com",
+      "date_publication": "2026-12-01",
+      "premiere_detection": "2026-12-02T04:27:35+00:00",
+      "statut": "Article à vérifier",
+      "categorie_source": "Presse"
+    },
     {
       "id": "59695a16eb1098ec48b2",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVDdNa1Z3SXZBVFNsUEx4bnA5T0xEc0dScEpIUWx3aHl1Qm9lSW1ObWlYSkRnN0dGSU5CSjBFMTNMTUdPS25zRlpjR29ENDlCTFA0SVEtV3VzQ2hkSThjVXAzaEpNYVhmUXJyYXBYMFNlUU1ZOXg3MDJWYzlmNkxHaGNyZWt4eGVlXzhpZjdVUkl6M0pkYkhkRzFCcEZCWm9keDlUUmZDUnFfTC1kNVNRWnA3b1lvY2d0cDZLRG11UFU4MkNISmc?oc=5",
