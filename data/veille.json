@@ -1,9 +1,9 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-02T04:27:35+00:00",
-  "sources_interrogees": 18,
-  "nouvelles_references": 2,
-  "requêtes_en_echec": 0,
+  "derniere_veille": "2026-12-03T09:01:37+00:00",
+  "sources_interrogees": 16,
+  "nouvelles_references": 0,
+  "requêtes_en_echec": 2,
   "reseaux_requetes_reussies": 14,
   "reseaux_requetes_en_echec": 0,
   "reseaux_requetes_prevues": 14,
@@ -138,22 +138,6 @@
       "domaine": "news.google.com",
       "date_publication": "2026-09-10",
       "premiere_detection": "2026-10-23T06:02:19+00:00",
-      "statut": "Article à vérifier"
-    },
-    {
-      "id": "f96e6c5a87f19a16c2bd",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVWNDSGdCUllVaFlnTUt1QThkUm1PZUtvNkdOWENJTy1ZVjkxeVNGeUZtMExhS3J6a2ZTN3BSdE5SSmZ3bGU5WF9VUmFMOUFIZ05KeFFkMnR3ZXdIQ3J5N2x3NzktbEx0STdUc09KZWxCVjFiV252R2ZkMG9jb0VPSHg5YUVOQW9xREZnVV9Rb1Q4MXVPVmQwVEVxdHZla0R3QjEtcEd4SjBwR3RIaUoxUE5nSC1CQVFXdTltdzVlaVhTd1ZxTFhIc0xXZmR2d1p3ZXg1NVJINW1fb24xQnRSa0ZYUUNtUExjX090ajNoV0dYNnNnSGJJcURrVUpkeTlqRjA4cmVjRG1xQ3ZT?oc=5",
-      "domaine": "news.google.com",
-      "date_publication": "2026-09-03",
-      "premiere_detection": "2026-09-25T16:39:42+00:00",
-      "statut": "Article à vérifier"
-    },
-    {
-      "id": "dbfec22c14c66d0cf360",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWEZCY196b3VyUlNtOXJIbWR0b1Fad0w4M1BjMHd1cndMSWhYYVo3cHJVRFdvYUk2VFNabl9lcllpYTM3bEF6cWpBaG9sQnZZS3pKOFd0WDc3LWRkME5NRl9oTS05Ul81aEZ5T0F1c0lLSUVZMDdvTUhlVUM1S0F6QWFFMmdiV2tONXNGWmZrZW1oUmV1aElncTNKd29LVGYzRGJqa3VWQTBqcTJndmwzaGtONmF4YVBkT3dpM25qNFhEMVJnLTJkOU9NUFMybkpPOFN3UHp5T3FOYklMc05ldGJpQVpUZlF0ZjdLazREbUN2MDdJaGV2VXlFM1FoWGc?oc=5",
-      "domaine": "news.google.com",
-      "date_publication": "2026-09-03",
-      "premiere_detection": "2026-09-27T13:01:45+00:00",
       "statut": "Article à vérifier"
     }
   ]
