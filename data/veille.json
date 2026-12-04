@@ -1,9 +1,9 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-04T08:17:21+00:00",
-  "sources_interrogees": 17,
-  "nouvelles_references": 1,
-  "requêtes_en_echec": 1,
+  "derniere_veille": "2026-12-04T21:28:59+00:00",
+  "sources_interrogees": 18,
+  "nouvelles_references": 0,
+  "requêtes_en_echec": 0,
   "reseaux_requetes_reussies": 14,
   "reseaux_requetes_en_echec": 0,
   "reseaux_requetes_prevues": 14,
