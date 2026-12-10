@@ -1,6 +1,6 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-09T12:45:26+00:00",
+  "derniere_veille": "2026-12-10T04:08:28+00:00",
   "sources_interrogees": 17,
   "nouvelles_references": 0,
   "requêtes_en_echec": 1,
@@ -131,22 +131,6 @@
       "domaine": "news.google.com",
       "date_publication": "2026-09-11",
       "premiere_detection": "2026-10-18T21:30:14+00:00",
-      "statut": "Article à vérifier"
-    },
-    {
-      "id": "f2dfbcf354125dadacaa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3BJZDVsQ3BjcXJnU2kyQi1FYTVQamozbEU3RjRfTzc4Z0dCdzJyRHhuNngxMWhwYVM1d3lWbjF2UjlfMnJUMXFERGVEUWVaZVlySlBVZ2lSaHEzaDlueVhYZWFBR2ROY1M3cHhweVFrMzdTMlVOeG9kWl9DX0V2eFIwMl9wblpSSWNKWkl3UjlsMDNKZjFfWnVFZFJPeUJFaHRpWjZtUTNKQ00?oc=5",
-      "domaine": "news.google.com",
-      "date_publication": "2026-09-10",
-      "premiere_detection": "2026-09-25T16:39:42+00:00",
-      "statut": "Article à vérifier"
-    },
-    {
-      "id": "872d7e2e8535a43e77de",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORWtvX3NTcnRGcy1VZFFYcHM3S0JwTW14aVVOTTNQdHdWdDREUkN3aEx0RTZyRWF2YjBlNDJKZ25Mc0ZuQm1xdTRRcUM0NE9UWXNxdDc3NVFnc1RldjJxXzdFclkxQVlfU1FXNVlpdV9ZM0hlek13UjZ0R2lnTndMYnVUck5jQWhRSlI1dGVfYjhQNS1HWld6VWl1enBrYW12NFFIR3V4U1ZPVEhoOGh2SDJZZkVhdEJVaUJ5cC1PQXFXLVh6TWxsaVo0Smpac0FrcnNlaGlfSEZFa1U?oc=5",
-      "domaine": "news.google.com",
-      "date_publication": "2026-09-10",
-      "premiere_detection": "2026-10-23T06:02:19+00:00",
       "statut": "Article à vérifier"
     }
   ]
