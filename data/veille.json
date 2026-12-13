@@ -1,13 +1,22 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-12T10:06:48+00:00",
+  "derniere_veille": "2026-12-13T05:12:52+00:00",
   "sources_interrogees": 17,
-  "nouvelles_references": 0,
+  "nouvelles_references": 1,
   "requêtes_en_echec": 1,
   "reseaux_requetes_reussies": 14,
   "reseaux_requetes_en_echec": 0,
   "reseaux_requetes_prevues": 14,
   "articles": [
+    {
+      "id": "448671b3341d2835891c",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbXgyZzVHYWdVSlhrY1VMcDNsMEU4TGdyMjhBZWpuc0x5WWNOLS0xWG8ySDB1cV9KYlhiT1o2anppWnBQMHhfcWEtZDhJbkptSkM3M1p5amlETklUUkxGNmN6Z09PS1I1YXhraFk5RmNLZVhqeDZRM3l2bEZvRF9QcUI3cGFLMzRxa0hLdHVIQzk3NjdLTUpqQ0Vmd05YR3doN3BVc2pMWnZuczcxVlNoSC0yNWU0N0pmbHBRY2x6djZhdUUwOTRWcjZ6dWwybElVaUNWLUhQZXNKN1BEUGltbXZ0MWVrUQ?oc=5",
+      "domaine": "news.google.com",
+      "date_publication": "2026-12-09",
+      "premiere_detection": "2026-12-13T05:12:52+00:00",
+      "statut": "Article à vérifier",
+      "categorie_source": "Presse"
+    },
     {
       "id": "bf5598fe99e90388c1f0",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzJBQXk3VUt6T0tSWDA5UzF6WHFaWWk5Q0VYLU1jdHdjc091Y2x4SmR0eC1ZT3Zvd0lfYWM2aW9HU1BBd3BWRjFycTBRRjN6UkVvR2c4Q2V3S0gtUnZ5X0J3aHlMYkJnOEVsZmxSbU1XU0tKaGJSOGg3UjV4VlZkenhQZjRHRlFEcFpHQmVhbVFGdXBkZG5HMFJfMERCSmhRX0g4ZnNpRFF2ZFdibEZ3alE4N0FVM0J6LUpaX0IwQmRnQQ?oc=5",
@@ -107,14 +116,6 @@
       "domaine": "news.google.com",
       "date_publication": "2026-10-15",
       "premiere_detection": "2026-10-15T22:16:56+00:00",
-      "statut": "Article à vérifier"
-    },
-    {
-      "id": "3c0077b5f5dd4b0d979f",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnJ5R05FblBmNktYcW5ENWdKNXYxb1lZWlBMT0pPMktIaktvVF9GY09BVVhDQzhqcFA0S2tBM0t1dTJkOG40czhjYm5BdFlGNjE0a3ppUVlhNjNNV3lRb0pRT3pXeTZRdjd3RzBiZVVGMXNNMXFraWxwS0xDbzlXSVZUcWlSMzVyUll5dmtaVG9DU3Y4QWlCSnFBcFJBWkxwSnBVSVRYejZPWFhsMV9BakZn?oc=5",
-      "domaine": "news.google.com",
-      "date_publication": "2026-09-13",
-      "premiere_detection": "2026-10-02T13:51:27+00:00",
       "statut": "Article à vérifier"
     }
   ]
