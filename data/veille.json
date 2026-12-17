@@ -1,9 +1,9 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-16T21:43:03+00:00",
-  "sources_interrogees": 17,
-  "nouvelles_references": 0,
-  "requêtes_en_echec": 1,
+  "derniere_veille": "2026-12-17T07:17:31+00:00",
+  "sources_interrogees": 18,
+  "nouvelles_references": 1,
+  "requêtes_en_echec": 0,
   "reseaux_requetes_reussies": 14,
   "reseaux_requetes_en_echec": 0,
   "reseaux_requetes_prevues": 14,
@@ -32,6 +32,15 @@
       "domaine": "news.google.com",
       "date_publication": "2026-12-01",
       "premiere_detection": "2026-12-02T04:27:35+00:00",
+      "statut": "Article à vérifier",
+      "categorie_source": "Presse"
+    },
+    {
+      "id": "485ff14920c5c0cc871e",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWU4yd2pZRzJfSHVBOEFOajk2RG1hcloxcTRwREFSXzI3d1JWeF83enFSQ0xyeWV0QUNlRkhaWVJCeDN3bkFSbUp0ZEhYZHRIb2VJWHA0ZllGbWtURFJ2bU40X3E3cGZ1NXBleFpXQXBqY2psLWJ0bXEtcVVRcldZWm9DZlhpOVNLLXQ3VFNWTWJVSWNoWmc5U0k2ZXF1dFFkSmZnTE1VcGZQN2pLamh2bWNOTjV4UFNSekswWGV3aw?oc=5",
+      "domaine": "news.google.com",
+      "date_publication": "2026-12-01",
+      "premiere_detection": "2026-12-17T07:17:31+00:00",
       "statut": "Article à vérifier",
       "categorie_source": "Presse"
     },
