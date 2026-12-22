@@ -1,13 +1,22 @@
 {
   "debut_veille": "2026-09-01",
-  "derniere_veille": "2026-12-21T16:54:54+00:00",
+  "derniere_veille": "2026-12-22T01:23:37+00:00",
   "sources_interrogees": 17,
-  "nouvelles_references": 0,
+  "nouvelles_references": 1,
   "requêtes_en_echec": 1,
   "reseaux_requetes_reussies": 14,
   "reseaux_requetes_en_echec": 0,
   "reseaux_requetes_prevues": 14,
   "articles": [
+    {
+      "id": "a328534b7ff7ae9dac0f",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUVhSHh4NERjd2stUk81N2JKb0JPUjdpdF9rYXFWZERxRHFjV01FT1p0LXVLenk1eXRtbUxuVlhJamYxN0d0bzRIUndtNXk0V0kyaU80N0tjdnYzYnhxOG5BMGxJd3dzTkdXVHZUekpLY1pQcnpkSHpZVEFKaHZQTnNSZzlmOERid2otVTRHOGlxY1JVMkpoWTVXQjgwaTlPZ3B0TWdGbzNoaXJRNnZrbElZTjg?oc=5",
+      "domaine": "news.google.com",
+      "date_publication": "2026-12-17",
+      "premiere_detection": "2026-12-22T01:23:37+00:00",
+      "statut": "Article à vérifier",
+      "categorie_source": "Presse"
+    },
     {
       "id": "448671b3341d2835891c",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbXgyZzVHYWdVSlhrY1VMcDNsMEU4TGdyMjhBZWpuc0x5WWNOLS0xWG8ySDB1cV9KYlhiT1o2anppWnBQMHhfcWEtZDhJbkptSkM3M1p5amlETklUUkxGNmN6Z09PS1I1YXhraFk5RmNLZVhqeDZRM3l2bEZvRF9QcUI3cGFLMzRxa0hLdHVIQzk3NjdLTUpqQ0Vmd05YR3doN3BVc2pMWnZuczcxVlNoSC0yNWU0N0pmbHBRY2x6djZhdUUwOTRWcjZ6dWwybElVaUNWLUhQZXNKN1BEUGltbXZ0MWVrUQ?oc=5",
